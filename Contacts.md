@@ -28,5 +28,4 @@ When a user enters their desired nickname, a couple of things happen
 2. When a user enters their nickname, it will be checked against the database to see if it already exists as we do not currently allow users to hold the same nickname.  
 &nbsp;&nbsp;&nbsp;&nbsp; a. The `onNicknamesLoaded(DocumentSnapshot doc, String requestedNickname)` method checks  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if the nickname lives in the database and returns the proper message to the user.  
-3. If the user is choosing their nickname for the first time, after choosing they will then be redirected to the main page  
-`ConversationsActivity`
+3. If the user is choosing their nickname for the first time, after choosing they will then be redirected to the main page `ConversationsActivity`
